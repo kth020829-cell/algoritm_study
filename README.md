@@ -6,10 +6,4 @@
 ## 🛠 사용 언어
 
 - **Python 3**
-
----
-
-## 📌 참고
-
-- 문제 출처: [Baekjoon Online Judge](https://www.acmicpc.net/)
 - 각 파일명은 문제 번호로 작성합니다. (예: `1234.py`)****
